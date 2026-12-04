@@ -1,12 +1,10 @@
-const LostForm = () => {
+const Lost_item_Form = () => {
     return (
         <form className="">
-            <input type="text" placeholder="What is your Lost Item" />
-            <textarea placeholder="Can You Describe About Your Product In Few Lines" />
-            <input type="text" placeholder="Where It Was Lost "/>
-            <input type="date"/>
+            <input type="text" placeholder="enter you name"/>
+
         </form>
     )
 }
 
-export default LostForm
+export default Lost_item_Form

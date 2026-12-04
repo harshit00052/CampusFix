@@ -1,6 +1,9 @@
-const Found_item_form = () => {
-    return(
-        <h1>Found Item Form</h1>
+const Found_item_Form = () => {
+    return (
+        <form className="">
+            <input type="text" placeholder="enter you name"/>
+        </form>
     )
 }
-export default Found_item_form
+
+export default Found_item_Form

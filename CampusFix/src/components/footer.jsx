@@ -1,6 +1,6 @@
 const Foot = () => {
     return (
-        <div className="flex justify-between px-5 py-2 border-y items-center">
+        <div className="flex justify-between px-5 py-2 border-t items-center">
             <div className="left">
                 <span className="text-pink-400">Thank you</span> for visiting     
             </div>

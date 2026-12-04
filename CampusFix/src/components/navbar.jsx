@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom"
+import Lost_found from "../pages/Lost-Found.jsx"
 import Logo from "./logo.jsx"
 
 const navbar = () => {
@@ -6,8 +8,8 @@ const navbar = () => {
             <Logo />
             
             <div className="flex gap-8">
-                <button className="text-stone-500 text-sm cursor-pointer">SUBMIT LOST-FOUND </button>
-                <button className="text-stone-500 text-sm cursor-pointer">VIEW ALL POSTS</button>
+                <Link className="text-stone-500 text-sm cursor-pointer" to='/Lost-Found'>SUBMIT LOST-FOUND </Link>
+                <Link className="text-stone-500 text-sm cursor-pointer" to='/Lost-Found'>VIEW ALL POSTS</Link>
             </div>
         </div>
     )

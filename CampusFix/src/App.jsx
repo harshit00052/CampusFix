@@ -1,8 +1,8 @@
 import Navbar from "./components/navbar"
-import Hero from "./components/hero.jsx"
 import Foot from "./components/footer.jsx"
-import FeatureLost from "./components/featureLost.jsx"
-import Main from "./pages/main.jsx"
+import Main from "./pages/main_section.jsx"
+import Lost_found from "./pages/Lost-Found.jsx"
+import { Route, Routes } from "react-router-dom"
 
 const App = () => {
   const lost_items = [
@@ -17,11 +17,12 @@ const App = () => {
         <Navbar />
       </div>
 
-      <>
-        <Main />
-      </>
+      <Routes>
+        <Route path='/' element={<Main />} />
+        <Route path='/Lost-Found' element={<Lost_found />} />
+      </Routes>
 
-      <footer className="px-10 ">
+      <footer className=" ">
         <Foot />
       </footer>
     </div>

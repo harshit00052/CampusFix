@@ -6,9 +6,8 @@ const navbar = () => {
             <Logo />
             
             <div className="flex gap-8">
-                <div className="text-stone-500 text-sm"><a href="#">SUBMIT LOST ITEM</a></div>
-                <div className="text-stone-500 text-sm"><a href="#">SUBMIT FOUND ITEM</a></div>
-                <div className="text-stone-500 text-sm"><a href="#">VIEW RECENT POSTS</a></div>
+                <button className="text-stone-500 text-sm cursor-pointer">SUBMIT LOST-FOUND </button>
+                <button className="text-stone-500 text-sm cursor-pointer">VIEW ALL POSTS</button>
             </div>
         </div>
     )
